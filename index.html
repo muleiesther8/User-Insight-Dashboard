@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>USER INSIGHT DASHBOARD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>USER INSIGHT DASHBOARD</h1>
+
+  <!-- Search bar with clear button -->
+  <div class="search-wrapper">
+    <input type="text" id="search" placeholder="🔍 Search users..." disabled>
+    <button id="clear-search">×</button>
+  </div>
+
+  <!-- Status messages (Loading / Error) -->
+  <div id="status">Loading...</div>
+
+  <!-- User cards will appear here -->
+  <div id="user-container"></div>
+
+  <!-- Main JS entry point -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
